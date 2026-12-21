@@ -24,7 +24,7 @@ export default function RootLayout({ children }) {
         <BoardProvider>
           <Nav />
           <main>{children}</main>
-          <footer className="footer">Sheger Board — Community & Transit Noticeboard · /footer>
+          <footer className="footer">Sheger Board — Community & Transit Noticeboard · </footer>
         </BoardProvider>
       </body>
     </html>
