@@ -65,10 +65,10 @@ export default function SubmitPage() {
   return (
     <section>
       <h1>Submit a Notice or Route Alert</h1>
-      {done && <p className="success" role="status">✅ Submitted! It now appears in the list.</p>}
+      {done && <p className="success" role="status">✅ubmitted! It now appears in the list.</p>}
       <form onSubmit={submit} noValidate className="form">
         <label htmlFor="title">Title</label>
-        <input id="title" name="title" value={v.title} onChange={change} maxLength={80} {...aria("title")} />
+        <input id="location" name="location" value={v.location} onChange={change} maxLength={40} {...aria("location")} />
         {err("title")}
 
         <label htmlFor="category">Category</label>
@@ -93,7 +93,7 @@ export default function SubmitPage() {
         {err("contact")}
 
         <label htmlFor="description">Description</label>
-        <textarea id="description" name="description" rows={4} value={v.description} onChange={change} maxLength={400} {...aria("description")} />
+        <textarea id="description" name="description" rows={4} value={v.description} onChange={change} maxLength={300} {...aria("description")} />
         {err("description")}
 
         <div className="actions">
