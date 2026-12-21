@@ -93,3 +93,14 @@ button { cursor: pointer; }
   .panel { position: static; }
   .filters select { margin-left: 0; }
 }
+@media (max-width: 480px) {
+  main { padding: 12px; }
+  .topbar { padding: 0 12px; }
+  .brand { font-size: 1.1rem; }
+  .saved-chip { margin-left: 0; }
+  .mrow { grid-template-columns: 64px 1fr 64px; }
+  .mtype { display: none; }
+  .grid { grid-template-columns: 1fr; }
+  .filters select { width: 100%; }
+  .form { padding: 14px; }
+}
