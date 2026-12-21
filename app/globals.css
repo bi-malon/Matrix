@@ -63,7 +63,7 @@ button { cursor: pointer; }
 .cat-detour { background: linear-gradient(135deg, #0e7490, #22d3ee); }
 .cat-info { background: linear-gradient(135deg, #475569, #94a3b8); }
 .card-body { padding: 12px 14px 14px; }
-.card h3 { margin: 0 0 6px; font-size: 1.05rem; }
+.card h2 { margin: 0 0 6px; font-size: 1.05rem; color: var(--text); }
 .route { color: var(--accent); margin: 0 0 6px; font-weight: 600; font-size: 0.9rem; }
 .desc { margin: 0 0 12px; font-size: 0.9rem; color: var(--muted); }
 .card-foot { display: flex; justify-content: space-between; align-items: center; gap: 8px; border-top: 1px solid var(--border); padding-top: 10px; }

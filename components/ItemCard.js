@@ -14,7 +14,7 @@ export default function ItemCard({ item }) {
         <span className={`pill prio ${item.priority.toLowerCase()}`}>● {item.priority}</span>
       </div>
       <div className="card-body">
-        <h3>{item.title}</h3>
+        <h2>{item.title}</h2>
         <p className="route">📍 {item.location}</p>
         <p className="desc">{item.description}</p>
         <div className="card-foot">
