@@ -89,7 +89,7 @@ export default function SubmitPage() {
         {err("location")}
 
         <label htmlFor="contact">Contact (email or phone)</label>
-        <input id="contact" name="contact" value={v.contact} onChange={change} {...aria("contact")} />
+        <input id="contact" name="contact" value={v.contact} onChange={change} inputMode="email" autoComplete="email" maxLength={60} {...aria("contact")} />
         {err("contact")}
 
         <label htmlFor="description">Description</label>
